@@ -2,6 +2,7 @@ import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import { PersonForm } from './PersonForm';
+import type { Person } from 'gift-exchange';
 
 const addPerson = async () => {
   await userEvent.click(
@@ -18,7 +19,7 @@ const renderHelper = (
   } = {},
 ) => {
   const { usedNames = [], usedGroups = [] } = opts;
-  const onSubmit = vi.fn();
+  const onSubmit = vi.fn<(person: Person) => void>();
 
   const utils = render(
     <PersonForm

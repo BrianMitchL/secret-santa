@@ -7,6 +7,8 @@ import { useEffect, useState } from 'react';
 import matchPairs from './match-pairs';
 import { Pairs } from './Pairs';
 
+// oxlint-disable typescript/no-unsafe-enum-comparison --- const enums aren't supported with Vite
+
 interface Props {
   people: Person[];
   exclusions: Exclusion[];
