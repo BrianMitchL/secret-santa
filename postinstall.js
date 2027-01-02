@@ -22,5 +22,5 @@ for await (const filePath of giftExchangeUmdFiles) {
 }
 
 console.log(
-  `copied ${copiedFiles} files from gift-exchange to public directory`,
+  `copied ${copiedFiles} file${copiedFiles === 1 ? '' : 's'} from gift-exchange to public directory`,
 );

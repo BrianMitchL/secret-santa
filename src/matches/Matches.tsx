@@ -13,11 +13,7 @@ interface Props {
 }
 
 const giftExchangeUmdPath =
-  window.location.origin +
-  import.meta.env.BASE_URL +
-  (import.meta.env.PROD
-    ? '/giftexchange.umd.production.js'
-    : '/giftexchange.umd.development.js');
+  window.location.origin + import.meta.env.BASE_URL + '/giftexchange.umd.js';
 
 const errorMessage =
   'No matches are possible with the given people and exclusions, or there was an error with the matching Worker. Please try again or change your configuration to allow everyone to match with someone.';

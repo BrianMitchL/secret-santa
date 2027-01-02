@@ -13,7 +13,7 @@
     "@types/node": "^24.10.9",
     "@types/react": "^19.2.9",
     "@types/react-dom": "^19.2.3",
-    "gift-exchange": "^4.0.4",
+    "gift-exchange": "^5.0.0",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-hook-form": "^7.71.1",
