@@ -1,5 +1,5 @@
 import '@exampledev/new.css';
-import 'typeface-inter';
+import '@fontsource/inter';
 import './index.css';
 
 import { StrictMode } from 'react';
