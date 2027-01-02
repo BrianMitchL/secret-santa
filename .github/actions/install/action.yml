@@ -1,13 +1,13 @@
-name: Install
+name: Check out & Install
+description: Common install setup
 
 runs:
   using: composite
   steps:
     - name: Install Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # 7.2.0
       with:
-        node-version: 24
-        cache: npm
+        node-version: 26
     - name: Install dependencies
       run: npm ci
       shell: bash

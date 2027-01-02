@@ -7,8 +7,8 @@ export const useStoredState = <
   defaultValue: S,
 ): [S, Dispatch<SetStateAction<S>>] => {
   const [value, setValue] = useState<S>(() => {
-    const value = localStorage.getItem(key);
-    return value !== null ? JSON.parse(value) : defaultValue;
+    const initialValue = localStorage.getItem(key);
+    return initialValue !== null ? JSON.parse(initialValue) : defaultValue;
   });
 
   useEffect(() => {

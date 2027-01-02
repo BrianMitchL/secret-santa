@@ -19,7 +19,7 @@ export function mapPeopleByGroup(people: Person[]) {
       }
       return acc;
     }, [])
-    .sort((a, b) => {
+    .toSorted((a, b) => {
       if (a.group === null || b.group === null) {
         return 1;
       }

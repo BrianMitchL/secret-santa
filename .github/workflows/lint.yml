@@ -13,23 +13,23 @@ jobs:
     name: Check JS
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install
         uses: ./.github/actions/install
-      - run: npm run check:js
+      - run: npm run lint
   check-format:
     name: Check Formatting
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install
         uses: ./.github/actions/install
-      - run: npm run check:js
+      - run: npm run fmt:check
   build:
     name: Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install
         uses: ./.github/actions/install
       - run: npm run build

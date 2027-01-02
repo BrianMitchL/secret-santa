@@ -59,9 +59,9 @@ export function Main() {
     );
   };
 
-  const removeExclusion = (exclusionKey: string) => {
+  const removeExclusion = (key: string) => {
     setExclusions((prevExclusions) =>
-      prevExclusions.filter((p) => p.key !== exclusionKey),
+      prevExclusions.filter((p) => p.key !== key),
     );
   };
 
@@ -133,11 +133,7 @@ export function Main() {
         </TabsContent>
         <TabsContent className="tabs-content" value="matches">
           <Section heading="Matches">
-            <Matches
-              key={[...people, ...exclusions].toString()}
-              people={people}
-              exclusions={exclusions}
-            />
+            <Matches people={people} exclusions={exclusions} />
           </Section>
         </TabsContent>
       </TabsRoot>

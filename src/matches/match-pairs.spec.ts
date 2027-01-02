@@ -4,7 +4,7 @@ import matchPairs from './match-pairs';
 
 beforeEach(() => {
   globalThis.GiftExchange = {
-    calculate: vi.fn().mockImplementation(calculate),
+    calculate: vi.fn<typeof calculate>().mockImplementation(calculate),
   };
 });
 

@@ -42,7 +42,7 @@ const renderHelper = (
     usedGroups = ['Group A', 'Group B'],
     usedExclusionKeys = [],
   } = opts;
-  const onSubmit = vi.fn();
+  const onSubmit = vi.fn<(exclusion: Exclusion) => void>();
 
   const utils = render(
     <ExclusionForm
