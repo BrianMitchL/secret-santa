@@ -28,8 +28,8 @@
     "test:coverage": "vitest run --coverage",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "check:format": "prettier --check \"**/*.{js,mjs,ts,tsx,json,md,css}\"",
-    "check:format:fix": "prettier --write \"**/*.{js,mjs,ts,tsx,json,md,css}\"",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
     "prepare": "husky"
   },
   "browserslist": {
@@ -56,21 +56,19 @@
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
+    "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
     "oxlint-tsgolint": "^7.1.2000",
-    "prettier": "^3.10.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vite-plugin-svgr": "^5.2.0",
     "vitest": "^5.1.2"
   },
-  "prettier": {
-    "singleQuote": true
-  },
   "engines": {
     "node": ">=24.13.0"
   },
   "lint-staged": {
+    "*": "oxfmt --no-error-on-unmatched-pattern",
     "*.{js,jsx,ts,tsx,mjs,cjs}": "npm run lint"
   },
   "allowScripts": {

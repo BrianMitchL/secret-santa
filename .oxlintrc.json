@@ -16,10 +16,7 @@
     "builtin": true,
     "browser": true
   },
-  "ignorePatterns": [
-    "dist/",
-    "public/"
-  ],
+  "ignorePatterns": ["dist/", "public/"],
   "options": {
     "reportUnusedDisableDirectives": "error",
     "typeAware": true
@@ -28,10 +25,7 @@
     "import/no-unassigned-import": [
       "error",
       {
-        "allow": [
-          "**/*.css",
-          "@fontsource/inter"
-        ]
+        "allow": ["**/*.css", "@fontsource/inter"]
       }
     ],
     "react/react-in-jsx-scope": "off"

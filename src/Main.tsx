@@ -133,10 +133,7 @@ export function Main() {
         </TabsContent>
         <TabsContent className="tabs-content" value="matches">
           <Section heading="Matches">
-            <Matches
-              people={people}
-              exclusions={exclusions}
-            />
+            <Matches people={people} exclusions={exclusions} />
           </Section>
         </TabsContent>
       </TabsRoot>
